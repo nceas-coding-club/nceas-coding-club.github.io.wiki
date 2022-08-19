@@ -1,8 +1,25 @@
+## Thursday, August 18
+Attendance: Halye, Angel, Nick, Daphne, Camila
+
+### Notes
+- We pull-request and merge branches!
+- After a couple of tries, we were able to merge the our-team branch into main by submitting a pull-request
+- We also modified the yml to make sure the different sections of our website are reflected on the top bar
+- We created qmd files for data-bytes and data-recipes
+- **This to remember:** 
+- Always render before pushing changes. This way, all files in the /doc folder are updated.
+- Because the main branch is protected, we can't push any changes directly to main. Always work from a branch and then pull-request.
+
+### Next Steps
+- Explore GitHub Projects to manage our tasks
+
+------
+
 ## Thursday, August 11
 Attendance: Daphne, Haley, Nick, Camila
 
 ### Notes
-- We learn about the command `quarto preview` --> let you preview the website live ina window of your browser. You have to press the stop buttonon the terminal to end the preview.
+- We learn about the command `quarto preview` --> let you preview the website live in the window of your browser. You have to press the stop button on the terminal to end the preview.
 - We installed [font awesome](https://fontawesome.com/) to add cool icons easily. 
 - [Here](https://github.com/quarto-ext/fontawesome) some documentation about Font Awesome Extension for Quarto and how to install it.
 - Create a section for Data recipe - here is how we do this... eg website
