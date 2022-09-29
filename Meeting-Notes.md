@@ -1,4 +1,4 @@
-## Thursday, September 30
+## Thursday, September 29
 Attendance: Nick, Angel, Haley, Althea, Camila
 
 ### Notes
