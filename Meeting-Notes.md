@@ -6,11 +6,11 @@ Attendance: Nick, Angel, Haley, Althea, Camila
 - Great resource: https://r-pkgs.org/
 
 ### Next Steps
-- Start using our meetings to get things done on our website
+- Start using our meetings to get things done on our website. But of course, if a cool topic comes up, we can go with the flow. 
 - Next week: figure out our landing page
 - Camila will write some text. Feel free to edit and re-write if needed. 
 - The goal would be to have a nice formatted landing page
-- Other things to do: Write a data recipe about decisions we made when creating a collaborative website. Reorganize "Our Team"?, and add font awesome to each of our descriptions. 
+- Other things to do: Write a data recipe about decisions we made when creating a collaborative website. Reorganize "Our Team"? and add font-awesome to each description. 
 
 
 ## Thursday, August 18
