@@ -1,5 +1,20 @@
+## Thursday, September 30
+Attendance: Nick, Angel, Haley, Althea, Camila
+
+### Notes
+- Chatted about building packages in R
+- Great resource: https://r-pkgs.org/
+
+### Next Steps
+- Start using our meetings to get things done on our website
+- Next week: figure out our landing page
+- Camila will write some text. Feel free to edit and re-write if needed. 
+- The goal would be to have a nice formatted landing page
+- Other things to do: Write a data recipe about decisions we made when creating a collaborative website. Reorganize "Our Team"?, and add font awesome to each of our descriptions. 
+
+
 ## Thursday, August 18
-Attendance: Halye, Angel, Nick, Daphne, Camila
+Attendance: Haley, Angel, Nick, Daphne, Camila
 
 ### Notes
 - We pull-request and merge branches!
