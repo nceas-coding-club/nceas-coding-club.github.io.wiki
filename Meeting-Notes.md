@@ -16,7 +16,7 @@ Attendance: Angel, Althea, Halina, Juliette, Sam
 - To `rebase` commits you've made on branch A into `main`, you have to `git checkout A` and then `git rebase main`
 - [Git resources explaining "rebasing" to a new branch](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 - `git fetch` --> lets you see changes before merging
-- `git rebase` --abort --> undo the rebase
+- `git rebase --abort` --> undo the rebase
 - `git diff main..origin/main` --> comparing changes in two branches
 - you can also `git merge --abort`
 - Using "graph" help understand where changes are happening
