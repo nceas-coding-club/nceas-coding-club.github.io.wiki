@@ -13,11 +13,11 @@ Attendance: Angel, Althea, Halina, Juliette, Sam
 - Best practice: Keep a linear history as much as possible
 - `rebase` - takes you back to a linear history. Copy -paste the commits ahead of one branch to another branch.
 - `rebase` - makes new commits with the same changes that you did in a certain branch. Copy and paste, but the pasting are "new commits" 
-`git fetch` --> lets you see changes before merging
-`git rebase` --abort --> undo the rebase
-git diff main..origin/main --> comparing changes in two branches
-you can also for git merge --abort
-Using "graph" help understand where changes are happening
+- `git fetch` --> lets you see changes before merging
+- `git rebase` --abort --> undo the rebase
+- `git diff main..origin/main` --> comparing changes in two branches
+- you can also `git merge --abort`
+- Using "graph" help understand where changes are happening
 
 
 
